@@ -3,8 +3,8 @@
 Aplikasi Web **Smart RT** adalah sistem prototipe frontend yang dikembangkan berdasarkan Daily Project 6. Sistem ini memberikan inovasi modern bagi kehidupan bertetangga dengan mendigitalisasi pengelolaan keuangan, keamanan (panic button & ronda-scan), dan demokrasi warga (e-voting).
 
 ## 🚀 Live Demo & Repository
-- **Web App (Published Link):** [*(Ganti teks ini dengan Link Vercel/Netlify Anda setelah deploy)*](https://)
-- **Source Code (GitHub):** [*(Ganti teks ini dengan Link GitHub Repository Anda)*](https://github.com/)
+- **Web App (Vercel):** [https://smartrt-web.vercel.app](https://smartrt-web.vercel.app)
+- **Source Code (GitHub):** [https://github.com/MIdhoo/SmartRT-Web](https://github.com/MIdhoo/SmartRT-Web)
 
 ---
 
@@ -20,6 +20,7 @@ Aplikasi harus dapat menjalankan fungsi-fungsi esensial yang dijanjikan.
 | 2 | E-Voting Warga | Warga masuk ke tab Voting dan menekan tombol Setuju/Tolak. | Menampilkan feedback "Suara Anda telah masuk" (centang hijau) dan tombol pilihan terkunci. | ✅ Lulus |
 | 3 | Dashboard Info | Warga melihat halaman Home saat pertama kali login. | Menampilkan tagihan iuran, kas RT real-time, dan menu akses cepat. | ✅ Lulus |
 | 4 | Ronda Checkpoint | Petugas Ronda memilih tab "Patroli" dan menekan tombol Kamera. | Menampilkan antarmuka untuk Scanner QR Code dan memunculkan riwayat checkpoint. | ✅ Lulus |
+| 5 | Authentication & Admin | Login menggunakan NIK admin dan masuk ke Dasbor RT untuk menambah akun warga. | Sistem mengarahkan ke dasbor RT. Warga baru berhasil disimpan di LocalStorage dan bisa dipakai login. | ✅ Lulus |
 
 ### 2. Usability (Kemudahan Penggunaan)
 Aplikasi harus mudah dimengerti, ringan dilihat, dan memiliki navigasi yang intuitif untuk segala usia (bahkan manula).
